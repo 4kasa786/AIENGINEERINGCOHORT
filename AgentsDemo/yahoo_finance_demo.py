@@ -9,7 +9,7 @@ def get_stock_price(ticker_symbol: str) -> str:
         print(stock.fast_info)
         price = stock.fast_info['last_price']
         currency = stock.fast_info["currency"]
-
+ 
         return json.dumps({
             "ticker": ticker_symbol.upper(),
             "price":price,
